@@ -1,0 +1,14 @@
+C:\Users\zMyl\Newprod\bin\Debug\net10.0\Newprod.exe
+C:\Users\zMyl\Newprod\bin\Debug\net10.0\Newprod.deps.json
+C:\Users\zMyl\Newprod\bin\Debug\net10.0\Newprod.runtimeconfig.json
+C:\Users\zMyl\Newprod\bin\Debug\net10.0\Newprod.dll
+C:\Users\zMyl\Newprod\bin\Debug\net10.0\Newprod.pdb
+C:\Users\zMyl\Newprod\obj\Debug\net10.0\Newprod.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\zMyl\Newprod\obj\Debug\net10.0\Newprod.AssemblyInfoInputs.cache
+C:\Users\zMyl\Newprod\obj\Debug\net10.0\Newprod.AssemblyInfo.cs
+C:\Users\zMyl\Newprod\obj\Debug\net10.0\Newprod.csproj.CoreCompileInputs.cache
+C:\Users\zMyl\Newprod\obj\Debug\net10.0\Newprod.dll
+C:\Users\zMyl\Newprod\obj\Debug\net10.0\refint\Newprod.dll
+C:\Users\zMyl\Newprod\obj\Debug\net10.0\Newprod.pdb
+C:\Users\zMyl\Newprod\obj\Debug\net10.0\Newprod.genruntimeconfig.cache
+C:\Users\zMyl\Newprod\obj\Debug\net10.0\ref\Newprod.dll

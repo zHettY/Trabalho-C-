@@ -1,0 +1,14 @@
+C:\Users\zMyl\Clientes\bin\Debug\net10.0\Clientes.exe
+C:\Users\zMyl\Clientes\bin\Debug\net10.0\Clientes.deps.json
+C:\Users\zMyl\Clientes\bin\Debug\net10.0\Clientes.runtimeconfig.json
+C:\Users\zMyl\Clientes\bin\Debug\net10.0\Clientes.dll
+C:\Users\zMyl\Clientes\bin\Debug\net10.0\Clientes.pdb
+C:\Users\zMyl\Clientes\obj\Debug\net10.0\Clientes.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\zMyl\Clientes\obj\Debug\net10.0\Clientes.AssemblyInfoInputs.cache
+C:\Users\zMyl\Clientes\obj\Debug\net10.0\Clientes.AssemblyInfo.cs
+C:\Users\zMyl\Clientes\obj\Debug\net10.0\Clientes.csproj.CoreCompileInputs.cache
+C:\Users\zMyl\Clientes\obj\Debug\net10.0\Clientes.dll
+C:\Users\zMyl\Clientes\obj\Debug\net10.0\refint\Clientes.dll
+C:\Users\zMyl\Clientes\obj\Debug\net10.0\Clientes.pdb
+C:\Users\zMyl\Clientes\obj\Debug\net10.0\Clientes.genruntimeconfig.cache
+C:\Users\zMyl\Clientes\obj\Debug\net10.0\ref\Clientes.dll

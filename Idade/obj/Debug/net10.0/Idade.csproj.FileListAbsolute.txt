@@ -1,0 +1,14 @@
+C:\Users\zMyl\Idade\bin\Debug\net10.0\Idade.exe
+C:\Users\zMyl\Idade\bin\Debug\net10.0\Idade.deps.json
+C:\Users\zMyl\Idade\bin\Debug\net10.0\Idade.runtimeconfig.json
+C:\Users\zMyl\Idade\bin\Debug\net10.0\Idade.dll
+C:\Users\zMyl\Idade\bin\Debug\net10.0\Idade.pdb
+C:\Users\zMyl\Idade\obj\Debug\net10.0\Idade.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\zMyl\Idade\obj\Debug\net10.0\Idade.AssemblyInfoInputs.cache
+C:\Users\zMyl\Idade\obj\Debug\net10.0\Idade.AssemblyInfo.cs
+C:\Users\zMyl\Idade\obj\Debug\net10.0\Idade.csproj.CoreCompileInputs.cache
+C:\Users\zMyl\Idade\obj\Debug\net10.0\Idade.dll
+C:\Users\zMyl\Idade\obj\Debug\net10.0\refint\Idade.dll
+C:\Users\zMyl\Idade\obj\Debug\net10.0\Idade.pdb
+C:\Users\zMyl\Idade\obj\Debug\net10.0\Idade.genruntimeconfig.cache
+C:\Users\zMyl\Idade\obj\Debug\net10.0\ref\Idade.dll
